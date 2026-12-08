@@ -1,7 +1,7 @@
 
-# 👋 Hi, I'm Mubasar Ibrar
+# Mubasar Ibrar
 
-### Unity Game Developer | Computer Science Graduate | AI-Assisted Developer
+### Unity Game Developer | Computer Science Graduate | AI-Assisted Development
 
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
@@ -10,15 +10,15 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/AI_Assisted_Development-412991?style=for-the-badge&logo=openai)
 
-## 👨‍💻 About Me
+## About Me
 
 I am a Computer Science graduate from the University of Engineering and Technology (UET), Lahore, and a professional Unity Game Developer at MCIT Game Studio.
 
 I specialize in 2D and 3D mobile game development, gameplay programming, interactive systems, vehicle controllers, and Android deployment.
 
-I am passionate about combining game development, artificial intelligence, and modern software engineering to create engaging interactive experiences.
+My interests include game development, artificial intelligence, modern software engineering, and interactive learning systems.
 
-## 🎮 Featured Published Games
+## Featured Published Games
 
 | Game | Key Features | Google Play |
 | --- | --- | --- |
@@ -28,9 +28,10 @@ I am passionate about combining game development, artificial intelligence, and m
 | US Truck Driving Real Cargo 3D | Truck simulation and cargo missions | [Play Now](https://play.google.com/store/apps/details?id=com.us.truck.driving.real.cargo) |
 | Offroad Jeep 4x4 SUV Racing 3D | Off-road driving and challenging terrain | [Play Now](https://play.google.com/store/apps/details?id=com.offroad.jeep.racing.hill.car.fordgame) |
 
-## 💼 Professional Experience
+## Professional Experience
 
 ### 3D Unity Game Developer
+
 **MCIT Game Studio | October 2025 – Present**
 
 - 3D mobile game development using Unity and C#.
@@ -43,6 +44,7 @@ I am passionate about combining game development, artificial intelligence, and m
 - Team collaboration and commercial game development.
 
 ### Game Development Intern
+
 **MCIT Game Studio | June 2025 – September 2025**
 
 - Gameplay programming.
@@ -50,7 +52,7 @@ I am passionate about combining game development, artificial intelligence, and m
 - Animation and scene management.
 - Game testing and debugging.
 
-## 🚀 Personal Projects & Prototypes
+## Personal Projects and Prototypes
 
 | Project | Technical Features |
 | --- | --- |
@@ -63,11 +65,11 @@ I am passionate about combining game development, artificial intelligence, and m
 
 These projects include personal experiments, prototypes, and ongoing development.
 
-## 🤖 AI-Assisted Game Development
+## AI-Assisted Game Development
 
-I actively integrate AI into my personal game development workflow to accelerate prototyping, implementation, debugging, and creative experimentation.
+I integrate artificial intelligence into my personal game development workflow to support rapid prototyping, implementation, debugging, and creative experimentation.
 
-### AI Tools & Technologies
+### AI Tools and Development Workflows
 
 - ChatGPT
 - OpenAI Codex
@@ -80,9 +82,9 @@ I actively integrate AI into my personal game development workflow to accelerate
 
 Selected personal projects have been developed with AI assistance, including code generation, gameplay mechanics, asset creation, and technical problem-solving.
 
-I combine AI-generated solutions with hands-on Unity integration, testing, configuration, and iterative refinement.
+I combine AI-generated solutions with hands-on Unity integration, configuration, gameplay testing, and iterative refinement.
 
-## 🛠 Technical Skills
+## Technical Skills
 
 | Category | Skills |
 | --- | --- |
@@ -98,26 +100,27 @@ I combine AI-generated solutions with hands-on Unity integration, testing, confi
 | AI Tools | ChatGPT, Codex, Unity MCP |
 | Platforms | Android |
 
-## 🎓 Education
+## Education
 
 ### Bachelor of Science in Computer Science
+
 University of Engineering and Technology (UET), Lahore
 
 2022 – 2026
 
 ### Game Development Diploma
+
 Hazza Institute of Technology, Islamabad
 
 2022
 
-## 🏆 Achievements
+## Achievements
 
 - First Position — Game Development Course Competition, August 2022.
 - Professional experience in commercial mobile game development.
 - Experience developing and publishing Android games.
-- AI-assisted game development and rapid prototyping.
 
-## 🔬 Research Interests
+## Research Interests
 
 - Artificial Intelligence in Game Development
 - Educational and Serious Games
@@ -127,12 +130,8 @@ Hazza Institute of Technology, Islamabad
 - Intelligent Game Systems
 - AI-Assisted Software Engineering
 
-## 🌍 Connect With Me
+## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mubasar-ibrar/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mubasar)
-
----
-
-### Building Games | Exploring AI | Creating Interactive Experiences
